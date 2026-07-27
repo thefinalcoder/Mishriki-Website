@@ -1,0 +1,26 @@
+# dependencies
+/node_modules
+
+# Next.js
+**/.next/
+**/out/
+/mishriki-redesign/
+
+# production
+/build
+/output/
+
+# local files
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+pnpm-debug.log*
+
+# environment
+.env*
+!.env.example
+
+# TypeScript
+*.tsbuildinfo
