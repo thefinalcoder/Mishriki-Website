@@ -22,6 +22,7 @@
     "vinext": "1.0.0-beta.4"
   },
   "devDependencies": {
+    "@cloudflare/vite-plugin": "1.47.0",
     "@tailwindcss/postcss": "^4.1.14",
     "@types/node": "^22.10.2",
     "@types/react": "^19.0.3",
@@ -32,6 +33,7 @@
     "eslint-config-next": "16.2.12",
     "tailwindcss": "^4.1.14",
     "typescript": "^5.7.2",
-    "vite": "8.1.5"
+    "vite": "8.1.5",
+    "wrangler": "4.114.0"
   }
 }

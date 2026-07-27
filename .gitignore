@@ -6,6 +6,7 @@
 **/out/
 /mishriki-redesign/
 /.vinext/
+/.wrangler/
 
 # production
 /build
