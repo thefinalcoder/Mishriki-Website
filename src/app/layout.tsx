@@ -42,12 +42,26 @@ export const metadata: Metadata = {
     siteName: "Eli Mishriki",
     type: "profile",
     locale: "en_US",
+    images: [
+      {
+        url: "/opengraph-image.png",
+        width: 1200,
+        height: 630,
+        alt: "Eli Mishriki — Systems Engineer",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
     title: "Eli Mishriki — Systems Engineer",
     description:
       "Infrastructure, automation, applied AI, and the engineering work behind reliable systems.",
+    images: [
+      {
+        url: "/opengraph-image.png",
+        alt: "Eli Mishriki — Systems Engineer",
+      },
+    ],
   },
   robots: {
     index: true,

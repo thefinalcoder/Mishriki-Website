@@ -7,6 +7,7 @@ export default defineConfig([
   ...nextTypescript,
   globalIgnores([
     "**/.next/**",
+    "**/dist/**",
     "**/out/**",
     "node_modules/**",
     "mishriki-redesign/**",
