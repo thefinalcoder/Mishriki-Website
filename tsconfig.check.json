@@ -1,0 +1,16 @@
+{
+  "extends": "./tsconfig.json",
+  "include": [
+    "next.config.ts",
+    "src/**/*.ts",
+    "src/**/*.tsx"
+  ],
+  "exclude": [
+    ".next",
+    "dist",
+    "mishriki-redesign",
+    "node_modules",
+    "out",
+    "output"
+  ]
+}

@@ -5,6 +5,7 @@
 **/.next/
 **/out/
 /mishriki-redesign/
+/.vinext/
 
 # production
 /build

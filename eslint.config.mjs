@@ -7,6 +7,7 @@ export default defineConfig([
   ...nextTypescript,
   globalIgnores([
     "**/.next/**",
+    "**/.vinext/**",
     "**/dist/**",
     "**/out/**",
     "node_modules/**",
