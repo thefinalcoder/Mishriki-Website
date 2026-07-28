@@ -1,472 +1,419 @@
 import Image from "next/image";
 import {
-  ArrowDown,
-  ArrowUpRight,
-  Bot,
-  BriefcaseBusiness,
-  Building2,
-  Check,
-  ChevronRight,
-  Download,
-  GraduationCap,
-  Mail,
-  MapPin,
-  Network,
-  Sparkles,
-  Users,
-} from "lucide-react";
-import { TopologyGraphic } from "@/components/TopologyGraphic";
-import {
-  caseStudies,
   experiences,
-  externalLinks,
-  labs,
-  leadership,
-  metrics,
-  skillGroups,
+  navigation,
+  personalLinks,
+  projects,
+  skills,
+  updates,
 } from "@/content/portfolio";
 
-const navigation = [
-  { label: "Work", href: "#work" },
-  { label: "Experience", href: "#experience" },
-  { label: "Skills", href: "#skills" },
-  { label: "Leadership", href: "#leadership" },
-  { label: "Contact", href: "#contact" },
-];
+const tickerText =
+  "CURRENTLY: SYSTEM ENGINEER @ LPL FINANCIAL // BUILDING INFRASTRUCTURE, AUTOMATION, AND APPLIED AI";
 
 export default function Home() {
   return (
-    <>
-      <header className="site-header">
-        <div className="site-header__inner">
-          <a className="wordmark" href="#top" aria-label="Eli Mishriki, home">
-            <span className="wordmark__mark">EM</span>
-            <span className="wordmark__name">Eli Mishriki</span>
-          </a>
-          <nav className="desktop-nav" aria-label="Primary navigation">
-            {navigation.map((item) => (
-              <a key={item.href} href={item.href}>
-                {item.label}
-              </a>
-            ))}
-          </nav>
-          <a
-            aria-label="Email Eli Mishriki"
-            className="header-contact"
-            href="mailto:eli.mishriki@gmail.com"
-          >
-            <span>Let&apos;s talk</span>
-            <ArrowUpRight size={16} strokeWidth={1.8} aria-hidden="true" />
-          </a>
+    <div className="page-shell" id="home">
+      <header className="masthead">
+        <div className="utility-bar">
+          <span>HTTP://MISHRIKI.ORG/ELI/</span>
+          <span>PERSONAL HOMEPAGE v2.0</span>
         </div>
-        <nav className="mobile-nav" aria-label="Mobile navigation">
-          {navigation.slice(0, 4).map((item) => (
-            <a key={item.href} href={item.href}>
-              {item.label}
-            </a>
-          ))}
-        </nav>
+
+        <div className="masthead__title">
+          <div>
+            <p className="site-label">WELCOME TO</p>
+            <h1>ELI MISHRIKI&apos;S HOME PAGE</h1>
+            <p className="subtitle">
+              SYSTEMS ENGINEER // SAN DIEGO, CA
+              <span className="terminal-cursor" aria-hidden="true">
+                _
+              </span>
+            </p>
+          </div>
+          <div className="masthead__status">
+            <span className="status-led" aria-hidden="true" />
+            ONLINE
+          </div>
+        </div>
+
+        <div className="ticker">
+          <strong>[LATEST]</strong>
+          <div className="ticker__window" aria-hidden="true">
+            <div className="ticker__track">
+              <span>{tickerText}&nbsp;&nbsp;&nbsp;***&nbsp;&nbsp;&nbsp;</span>
+              <span>{tickerText}&nbsp;&nbsp;&nbsp;***&nbsp;&nbsp;&nbsp;</span>
+            </div>
+          </div>
+        </div>
       </header>
 
-      <main id="main-content">
-        <section className="hero" id="top">
-          <div className="hero__mesh" aria-hidden="true" />
-          <div className="container hero__grid">
-            <div className="hero__copy">
-              <div className="eyebrow" data-reveal>
-                <span className="status-dot" aria-hidden="true" />
-                Systems Engineer · San Diego, California
-              </div>
-              <h1 data-reveal>
-                Infrastructure.
-                <br />
-                Automation.
-                <br />
-                <span>Applied AI.</span>
-              </h1>
-              <p className="hero__intro" data-reveal>
-                I work across infrastructure, automation, and applied AI. I
-                enjoy taking ownership, helping teams succeed, and making
-                complex systems easier to build and operate.
-              </p>
-              <div className="hero__actions" data-reveal>
-                <a className="button button--primary" href="#work">
-                  View my work
-                  <ArrowDown size={17} strokeWidth={2} aria-hidden="true" />
-                </a>
-                <a
-                  className="button button--secondary"
-                  href="/eli-mishriki-resume.pdf"
-                >
-                  Download résumé
-                  <Download size={17} strokeWidth={1.8} aria-hidden="true" />
-                </a>
-                <a
-                  className="button button--text"
-                  href="https://www.linkedin.com/in/elimishriki"
-                  target="_blank"
-                  rel="noreferrer"
-                >
-                  LinkedIn
-                  <ArrowUpRight
-                    size={16}
-                    strokeWidth={1.8}
-                    aria-hidden="true"
-                  />
-                </a>
-              </div>
-            </div>
-
-            <div className="hero__visual" data-reveal>
-              <div className="portrait-card">
-                <div className="portrait-card__image">
-                  <Image
-                    src="/eli-mishriki.jpg"
-                    alt="Eli Mishriki"
-                    fill
-                    priority
-                    sizes="(max-width: 900px) 92vw, 440px"
-                  />
-                </div>
-                <div className="portrait-card__meta">
-                  <span>Currently</span>
-                  <strong>System Engineer at LPL Financial</strong>
-                </div>
-              </div>
-              <div className="hero__topology">
-                <TopologyGraphic />
-              </div>
-            </div>
-          </div>
-          <div className="container hero__footer">
-            <p>
-              Building the systems behind financial platforms and
-              critical-energy infrastructure.
-            </p>
-            <a href="#impact" aria-label="Continue to impact metrics">
-              <span>Scroll to explore</span>
-              <ArrowDown size={15} aria-hidden="true" />
+      <div className="site-grid">
+        <aside className="sidebar" aria-label="Site information">
+          <section className="sidebar-block photo-block">
+            <h2 className="sidebar-title">/WEBMASTER</h2>
+            <a
+              className="portrait-link"
+              href="/eli-mishriki.jpg"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="View Eli Mishriki's full graduation photo"
+            >
+              <Image
+                className="portrait"
+                src="/eli-mishriki-portrait.webp"
+                alt="Eli Mishriki in SDSU graduation attire"
+                width={480}
+                height={640}
+                priority
+                sizes="(max-width: 680px) 112px, 146px"
+              />
             </a>
-          </div>
-        </section>
+            <p className="file-note">ELI_MISHRIKI.JPG</p>
+            <a
+              className="small-link"
+              href="/eli-mishriki.jpg"
+              target="_blank"
+              rel="noreferrer"
+            >
+              [VIEW FULL PHOTO]
+            </a>
+          </section>
 
-        <section className="impact" id="impact" aria-label="Impact metrics">
-          <div className="container impact__grid">
-            {metrics.map((metric, index) => (
-              <div className="metric" key={metric.label} data-reveal>
-                <span className="metric__index">
-                  {String(index + 1).padStart(2, "0")}
-                </span>
-                <strong>{metric.value}</strong>
-                <span>{metric.label}</span>
-              </div>
-            ))}
-          </div>
-        </section>
+          <nav className="sidebar-block directory" aria-label="Directory">
+            <h2 className="sidebar-title">/DIRECTORY</h2>
+            <ul>
+              {navigation.map((item) => (
+                <li key={item.href}>
+                  <span aria-hidden="true">[+]</span>{" "}
+                  <a href={item.href}>{item.label}</a>
+                </li>
+              ))}
+            </ul>
+          </nav>
 
-        <section className="section section--paper work" id="work">
-          <div className="container">
-            <div className="section-heading" data-reveal>
+          <section className="sidebar-block system-status" id="status">
+            <h2 className="sidebar-title">/CURRENT_STATUS</h2>
+            <dl>
               <div>
-                <span className="section-kicker">Selected work</span>
-                <h2>Complex work, made clearer.</h2>
-              </div>
-              <p>
-                Public-level case studies from infrastructure, automation, and
-                critical-energy projects. The details stay intentionally
-                focused on my contribution and measurable outcomes.
-              </p>
-            </div>
-
-            <div className="case-studies">
-              {caseStudies.map((study) => (
-                <article className="case-study" key={study.number} data-reveal>
-                  <div className="case-study__rail">
-                    <span>{study.number}</span>
-                    <i />
-                    <span>{study.period}</span>
-                  </div>
-                  <div className="case-study__content">
-                    <div className="case-study__title">
-                      <p>{study.organization}</p>
-                      <h3>{study.title}</h3>
-                    </div>
-                    <p className="case-study__summary">{study.summary}</p>
-                    <p className="case-study__contribution">
-                      {study.contribution}
-                    </p>
-                    <div className="case-study__outcomes">
-                      {study.outcomes.map((outcome) => (
-                        <div key={outcome}>
-                          <Check size={16} strokeWidth={2} aria-hidden="true" />
-                          <span>{outcome}</span>
-                        </div>
-                      ))}
-                    </div>
-                    <div className="tag-row">
-                      {study.disciplines.map((discipline) => (
-                        <span key={discipline}>{discipline}</span>
-                      ))}
-                    </div>
-                  </div>
-                </article>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        <section className="section experience" id="experience">
-          <div className="container experience__grid">
-            <div className="experience__intro" data-reveal>
-              <span className="section-kicker section-kicker--dark">
-                Experience
-              </span>
-              <h2>Learning by owning real work.</h2>
-              <p>
-                My path has moved from network security and teaching into
-                systems engineering for infrastructure that people and
-                businesses rely on.
-              </p>
-              <div className="education-card">
-                <GraduationCap size={24} strokeWidth={1.6} aria-hidden="true" />
-                <div>
-                  <span>Education</span>
-                  <strong>BS, Computer Science</strong>
-                  <p>San Diego State University · 2025</p>
-                </div>
-              </div>
-            </div>
-
-            <div className="timeline">
-              {experiences.map((experience, index) => (
-                <article className="timeline__item" key={`${experience.role}-${experience.period}`} data-reveal>
-                  <div className="timeline__marker">
-                    <span>{String(index + 1).padStart(2, "0")}</span>
-                  </div>
-                  <div className="timeline__content">
-                    <div className="timeline__meta">
-                      <span>{experience.period}</span>
-                      <span>
-                        <MapPin size={13} aria-hidden="true" />
-                        {experience.location}
-                      </span>
-                    </div>
-                    <h3>{experience.role}</h3>
-                    <p className="timeline__organization">
-                      {experience.organization}
-                    </p>
-                    <p>{experience.summary}</p>
-                  </div>
-                </article>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        <section className="section section--paper skills" id="skills">
-          <div className="container">
-            <div className="section-heading" data-reveal>
-              <div>
-                <span className="section-kicker">Capabilities</span>
-                <h2>A systems view of the stack.</h2>
-              </div>
-              <p>
-                I am most interested in the boundaries between applications,
-                infrastructure, automation, and the teams responsible for
-                keeping everything moving.
-              </p>
-            </div>
-
-            <div className="skills__grid">
-              {skillGroups.map((group, index) => (
-                <article className="skill-card" key={group.title} data-reveal>
-                  <div className="skill-card__icon" aria-hidden="true">
-                    {index === 0 && <Building2 />}
-                    {index === 1 && <Bot />}
-                    {index === 2 && <Network />}
-                    {index === 3 && <Sparkles />}
-                  </div>
-                  <span className="skill-card__number">
-                    {String(index + 1).padStart(2, "0")}
-                  </span>
-                  <h3>{group.title}</h3>
-                  <p>{group.description}</p>
-                  <ul>
-                    {group.skills.map((skill) => (
-                      <li key={skill}>{skill}</li>
-                    ))}
-                  </ul>
-                </article>
-              ))}
-            </div>
-
-            <div className="foundation" data-reveal>
-              <div className="foundation__icon">
-                <Network aria-hidden="true" />
+                <dt>STATE</dt>
+                <dd>
+                  <span className="status-led status-led--small" aria-hidden="true" />{" "}
+                  ONLINE
+                </dd>
               </div>
               <div>
-                <span>Security as a foundation</span>
-                <h3>Useful context, not the whole story.</h3>
+                <dt>ROLE</dt>
+                <dd>SYSTEM ENGINEER</dd>
               </div>
-              <p>
-                CCDC, firewall platforms, Splunk, wireless security, and
-                incident response taught me to think about failure modes early.
-                That background now informs how I approach infrastructure and
-                automation.
-              </p>
-            </div>
-          </div>
-        </section>
-
-        <section className="section leadership" id="leadership">
-          <div className="container">
-            <div className="leadership__heading" data-reveal>
-              <span className="section-kicker section-kicker--dark">
-                Leadership & community
-              </span>
-              <h2>I want to grow into the kind of engineer teams trust.</h2>
-              <p>
-                That starts with taking responsibility, sharing what I know,
-                listening carefully, and helping the people around me do their
-                best work.
-              </p>
-            </div>
-
-            <div className="leadership__grid">
-              {leadership.map((item, index) => (
-                <article className="leadership-card" key={item.title} data-reveal>
-                  <div className="leadership-card__top">
-                    <span>{String(index + 1).padStart(2, "0")}</span>
-                    {index === 0 || index === 1 ? (
-                      <Users size={22} strokeWidth={1.5} aria-hidden="true" />
-                    ) : index === 2 ? (
-                      <GraduationCap
-                        size={22}
-                        strokeWidth={1.5}
-                        aria-hidden="true"
-                      />
-                    ) : (
-                      <BriefcaseBusiness
-                        size={22}
-                        strokeWidth={1.5}
-                        aria-hidden="true"
-                      />
-                    )}
-                  </div>
-                  <h3>{item.title}</h3>
-                  <p className="leadership-card__organization">
-                    {item.organization}
-                  </p>
-                  <p>{item.description}</p>
-                  <span className="leadership-card__period">{item.period}</span>
-                </article>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        <section className="section section--paper lab">
-          <div className="container">
-            <div className="section-heading" data-reveal>
               <div>
-                <span className="section-kicker">Lab & writing</span>
-                <h2>Small projects, real curiosity.</h2>
+                <dt>ORG</dt>
+                <dd>LPL FINANCIAL</dd>
               </div>
-              <p>
-                A few public artifacts from the security and computer-science
-                work that helped build my technical foundation.
-              </p>
-            </div>
-            <div className="lab__grid">
-              {labs.map((item, index) => (
-                <a
-                  className="lab-card"
-                  href={item.href}
-                  key={item.title}
-                  target={item.href.startsWith("http") ? "_blank" : undefined}
-                  rel={item.href.startsWith("http") ? "noreferrer" : undefined}
-                  data-reveal
-                >
-                  <div className="lab-card__meta">
-                    <span>{item.type}</span>
-                    <span>{String(index + 1).padStart(2, "0")}</span>
-                  </div>
-                  <h3>{item.title}</h3>
-                  <p>{item.description}</p>
-                  <span className="lab-card__action">
-                    {item.action}
-                    <ArrowUpRight size={17} aria-hidden="true" />
-                  </span>
-                </a>
-              ))}
-            </div>
-          </div>
-        </section>
+              <div>
+                <dt>UPTIME</dt>
+                <dd>99.98%</dd>
+              </div>
+            </dl>
+          </section>
 
-        <section className="contact" id="contact">
-          <div className="contact__mesh" aria-hidden="true" />
-          <div className="container contact__inner">
-            <div data-reveal>
-              <span className="section-kicker section-kicker--contact">
-                Let&apos;s connect
-              </span>
-              <h2>
-                Infrastructure, AI, or
-                <br />
-                an interesting problem?
-              </h2>
+          <div className="best-viewed">
+            <strong>BEST VIEWED AT</strong>
+            <span>1024 × 768</span>
+            <small>OR ANYTHING ELSE</small>
+          </div>
+        </aside>
+
+        <main id="main-content" className="main-column">
+          <section className="panel" id="about">
+            <div className="panel__title">
+              <h2>ABOUT ME</h2>
+              <span>ABOUT.TXT</span>
             </div>
-            <div className="contact__aside" data-reveal>
+            <div className="panel__body intro">
               <p>
-                I am always interested in meeting thoughtful engineers and
-                learning about the systems they are building.
+                Systems engineer focused on infrastructure, automation, and
+                applied AI. I like owning hard problems, helping teams, and
+                building useful systems.
               </p>
-              <a className="contact__email" href="mailto:eli.mishriki@gmail.com">
-                <Mail size={21} strokeWidth={1.7} aria-hidden="true" />
-                eli.mishriki@gmail.com
-                <ArrowUpRight size={18} aria-hidden="true" />
-              </a>
-              <div className="contact__links">
-                {externalLinks
-                  .filter((link) => link.label !== "Email")
-                  .map((link) => (
-                    <a
-                      key={link.label}
-                      href={link.href}
-                      target="_blank"
-                      rel="noreferrer"
-                    >
-                      {link.label}
-                      <ChevronRight size={14} aria-hidden="true" />
-                    </a>
+              <div className="ascii-divider" aria-hidden="true">
+                +----------------------------------------------+
+              </div>
+              <p className="current-line">
+                <strong>NOW:</strong> infrastructure migrations + AI-assisted
+                design
+              </p>
+              <p className="current-line">
+                <strong>NEXT:</strong> deeper systems work + technical
+                leadership
+              </p>
+            </div>
+          </section>
+
+          <section className="panel system-log" aria-labelledby="system-log-title">
+            <div className="panel__title">
+              <h2 id="system-log-title">SYSTEM.LOG</h2>
+              <span>PUBLIC METRICS</span>
+            </div>
+            <div className="panel__body">
+              <ul className="log-line">
+                <li>
+                  <strong>8+</strong> MIGRATIONS
+                </li>
+                <li>
+                  <strong>200+</strong> VMS
+                </li>
+                <li>
+                  <strong>1,000+</strong> CONFIGURATIONS
+                </li>
+                <li>
+                  <strong>80,000+</strong> ADVISORS
+                </li>
+              </ul>
+            </div>
+          </section>
+
+          <section className="panel" id="experience">
+            <div className="panel__title">
+              <h2>WORK EXPERIENCE</h2>
+              <span>EXPERIENCE.DAT</span>
+            </div>
+            <div className="table-wrap">
+              <table className="data-table experience-table">
+                <caption className="sr-only">
+                  Eli Mishriki&apos;s work experience
+                </caption>
+                <thead>
+                  <tr>
+                    <th scope="col">PERIOD</th>
+                    <th scope="col">ROLE / ORGANIZATION</th>
+                    <th scope="col">NOTES</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {experiences.map((experience) => (
+                    <tr key={`${experience.role}-${experience.period}`}>
+                      <td data-label="PERIOD">
+                        <time>{experience.period}</time>
+                      </td>
+                      <td data-label="ROLE / ORG">
+                        <strong>{experience.role}</strong>
+                        <span>{experience.organization}</span>
+                      </td>
+                      <td data-label="NOTES">{experience.summary}</td>
+                    </tr>
                   ))}
-                <a href="/eli-mishriki-resume.pdf">
-                  Résumé
-                  <ChevronRight size={14} aria-hidden="true" />
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section className="panel" id="projects">
+            <div className="panel__title">
+              <h2>PROJECT ARCHIVE</h2>
+              <span>3 RECORDS FOUND</span>
+            </div>
+            <div className="table-wrap">
+              <table className="data-table project-table">
+                <caption className="sr-only">
+                  Selected projects by Eli Mishriki
+                </caption>
+                <thead>
+                  <tr>
+                    <th scope="col">ID</th>
+                    <th scope="col">PROJECT</th>
+                    <th scope="col">STATUS / DATE</th>
+                    <th scope="col">DETAILS</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {projects.map((project) => (
+                    <tr key={project.id}>
+                      <td data-label="ID" className="project-id">
+                        {project.id}
+                      </td>
+                      <td data-label="PROJECT">
+                        <strong>{project.name}</strong>
+                        <span>{project.technologies}</span>
+                      </td>
+                      <td data-label="STATUS / DATE">
+                        <span
+                          className={`record-status record-status--${project.status.toLowerCase()}`}
+                        >
+                          {project.status}
+                        </span>
+                        <time dateTime={project.updated}>{project.updated}</time>
+                      </td>
+                      <td data-label="DETAILS">
+                        <p>{project.description}</p>
+                        <div className="project-links">
+                          <a
+                            href={project.primaryLink.href}
+                            target={
+                              project.primaryLink.external
+                                ? "_blank"
+                                : undefined
+                            }
+                            rel={
+                              project.primaryLink.external
+                                ? "noreferrer"
+                                : undefined
+                            }
+                          >
+                            [{project.primaryLink.label}]
+                          </a>
+                          {project.source.href ? (
+                            <a
+                              href={project.source.href}
+                              target={
+                                project.source.external
+                                  ? "_blank"
+                                  : undefined
+                              }
+                              rel={
+                                project.source.external
+                                  ? "noreferrer"
+                                  : undefined
+                              }
+                            >
+                              [{project.source.label}]
+                            </a>
+                          ) : (
+                            <span>[SOURCE: {project.source.label}]</span>
+                          )}
+                        </div>
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section className="panel" id="skills">
+            <div className="panel__title">
+              <h2>SKILLS</h2>
+              <span>SKILLS.CFG</span>
+            </div>
+            <div className="table-wrap">
+              <table className="data-table skills-table">
+                <caption className="sr-only">
+                  Eli Mishriki&apos;s technical skills
+                </caption>
+                <thead>
+                  <tr>
+                    <th scope="col">CATEGORY</th>
+                    <th scope="col">TOOLS / INTERESTS</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {skills.map((skill) => (
+                    <tr key={skill.category}>
+                      <th scope="row" data-label="CATEGORY">
+                        <span>{skill.category}</span>
+                      </th>
+                      <td data-label="TOOLS / INTERESTS">{skill.items}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section className="panel download-panel" id="resume">
+            <div className="panel__title">
+              <h2>RESUME</h2>
+              <span>DOWNLOAD AREA</span>
+            </div>
+            <div className="panel__body download-row">
+              <div>
+                <strong>ELI_MISHRIKI_RESUME.PDF</strong>
+                <span>PDF / 125 KB / 1 PAGE</span>
+              </div>
+              <a
+                className="bevel-button"
+                href="/eli-mishriki-resume.pdf"
+                download
+              >
+                DOWNLOAD RESUME
+              </a>
+            </div>
+          </section>
+
+          <section className="panel" id="updates">
+            <div className="panel__title">
+              <h2>RECENT UPDATES</h2>
+              <span>CHANGELOG.TXT</span>
+            </div>
+            <div className="panel__body">
+              <ul className="updates-list">
+                {updates.map((update) => (
+                  <li key={update.date}>
+                    <time dateTime={update.date}>{update.date}</time>
+                    <span aria-hidden="true">::</span>
+                    <span>{update.message}</span>
+                    {update.isNew ? <strong>NEW!</strong> : null}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </section>
+
+          <div className="two-panel-row">
+            <section className="panel" id="contact">
+              <div className="panel__title">
+                <h2>CONTACT</h2>
+                <span>GUESTBOOK</span>
+              </div>
+              <div className="panel__body contact-copy">
+                <p>Have an infrastructure, AI, or systems problem?</p>
+                <a
+                  className="bevel-button"
+                  href="mailto:eli.mishriki@gmail.com"
+                >
+                  SEND EMAIL
                 </a>
               </div>
-            </div>
+            </section>
+
+            <section className="panel" id="links">
+              <div className="panel__title">
+                <h2>PERSONAL LINKS</h2>
+                <span>BOOKMARKS.HTM</span>
+              </div>
+              <div className="panel__body">
+                <ul className="link-list">
+                  {personalLinks.map((link) => (
+                    <li key={link.label}>
+                      <span aria-hidden="true">&gt;</span>{" "}
+                      <a
+                        href={link.href}
+                        target={link.external ? "_blank" : undefined}
+                        rel={link.external ? "noreferrer" : undefined}
+                      >
+                        {link.label}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </section>
           </div>
-        </section>
-      </main>
+        </main>
+      </div>
 
       <footer className="site-footer">
-        <div className="container site-footer__inner">
-          <div>
-            <span className="wordmark__mark">EM</span>
-            <p>Eli Mishriki · Systems Engineer</p>
-          </div>
-          <p>Built with care in San Diego.</p>
-          <a href="#top">
-            Back to top
-            <ArrowDown
-              className="back-to-top__icon"
-              size={14}
-              aria-hidden="true"
-            />
-          </a>
+        <div>
+          <span>LAST UPDATED: 2026-07-27</span>
+          <span>MADE WITH HTML / CSS / TYPESCRIPT</span>
+        </div>
+        <div>
+          <span className="visitor-counter">
+            VISITOR: 000042
+          </span>
+          <a href="#home">[BACK TO TOP]</a>
         </div>
       </footer>
-    </>
+    </div>
   );
 }

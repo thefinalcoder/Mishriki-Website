@@ -10,11 +10,9 @@
     "build:next": "next build",
     "start": "vinext start",
     "lint": "eslint .",
-    "typecheck": "tsc --noEmit -p tsconfig.check.json",
-    "resume": "python scripts/generate_resume.py"
+    "typecheck": "tsc --noEmit -p tsconfig.check.json"
   },
   "dependencies": {
-    "lucide-react": "^0.468.0",
     "next": "16.2.12",
     "react": "19.2.8",
     "react-dom": "19.2.8",
@@ -23,7 +21,6 @@
   },
   "devDependencies": {
     "@cloudflare/vite-plugin": "1.47.0",
-    "@tailwindcss/postcss": "^4.1.14",
     "@types/node": "^22.10.2",
     "@types/react": "^19.0.3",
     "@types/react-dom": "^19.0.2",
@@ -31,7 +28,6 @@
     "@vitejs/plugin-rsc": "0.5.30",
     "eslint": "^9.17.0",
     "eslint-config-next": "16.2.12",
-    "tailwindcss": "^4.1.14",
     "typescript": "^5.7.2",
     "vite": "8.1.5",
     "wrangler": "4.114.0"
