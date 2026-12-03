@@ -63,11 +63,11 @@ export const experiences: ExperienceRecord[] = [
       "Design infrastructure and coordinate enterprise application migrations.",
   },
   {
-    period: "JAN 2024 - CURRENT",
+    period: "PRIOR ROLE",
     role: "System Engineer",
     organization: "VLI-EV",
     summary:
-      "Build BMS software for electric trains, microgrids, and energy storage.",
+      "Built BMS software for electric trains, microgrids, and energy storage.",
   },
   {
     period: "JUN 2025 - AUG 2025",
@@ -135,7 +135,7 @@ export const projects: ProjectRecord[] = [
     },
     source: {
       label: "VIEW SOURCE",
-      href: "https://github.com/thefinalcoder/Mishriki-Website",
+      href: "https://github.com/thefinalcoder/eli-personal-portfolio",
       external: true,
     },
   },
